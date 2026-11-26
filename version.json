@@ -2,6 +2,12 @@
   "contentVersion": "0.5.1",
   "minApkVersionCode": 5,
   "pckUrl": "https://cdn.jsdelivr.net/gh/zhoumozhou01-crypto/wenxulu-patches@7e56040723327b4097c01b8ea2e62866e89ccd65/wenxulu-0.5.1.pck",
+  "pckUrls": [
+    "https://jsd.onmicrosoft.cn/gh/zhoumozhou01-crypto/wenxulu-patches@7e56040723327b4097c01b8ea2e62866e89ccd65/wenxulu-0.5.1.pck",
+    "https://cdn.jsdmirror.com/gh/zhoumozhou01-crypto/wenxulu-patches@7e56040723327b4097c01b8ea2e62866e89ccd65/wenxulu-0.5.1.pck",
+    "https://cdn.jsdelivr.net/gh/zhoumozhou01-crypto/wenxulu-patches@7e56040723327b4097c01b8ea2e62866e89ccd65/wenxulu-0.5.1.pck",
+    "https://fastly.jsdelivr.net/gh/zhoumozhou01-crypto/wenxulu-patches@7e56040723327b4097c01b8ea2e62866e89ccd65/wenxulu-0.5.1.pck"
+  ],
   "sha256": "7a975bae8b9ab61c477a6e33aaa4cf115a13f5db82dbc23785634f1ec2f2dc8a",
-  "notes": "问墟录 0.5.1 热更新：修复光门确认前往被摇杆挡住。补丁下载改走 jsDelivr，便于国内网络获取。"
+  "notes": "问墟录 0.5.1 热更新：修复光门确认前往被摇杆挡住。补丁下载优先走 jsDelivr 及国内镜像，便于现有 0.5.0 安装包获取。0.5.2 安装包已内置这些修正，无需再下此补丁。"
 }
