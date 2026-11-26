@@ -1,7 +1,7 @@
 {
   "contentVersion": "0.5.1",
   "minApkVersionCode": 5,
-  "pckUrl": "https://github.com/zhoumozhou01-crypto/wenxulu-patches/releases/download/v0.5.1/wenxulu-0.5.1.pck",
+  "pckUrl": "https://cdn.jsdelivr.net/gh/zhoumozhou01-crypto/wenxulu-patches@7e56040723327b4097c01b8ea2e62866e89ccd65/wenxulu-0.5.1.pck",
   "sha256": "7a975bae8b9ab61c477a6e33aaa4cf115a13f5db82dbc23785634f1ec2f2dc8a",
-  "notes": "问墟录 0.5.1 热更新：修复光门「确认前往」被虚拟摇杆挡住点不到的问题；确认键改为屏幕下半偏右的大号横条，并带按下反馈；弹窗时隐藏摇杆和战斗键。界面改为宣纸墨线风格，场景方块加上水墨贴图与轮廓，并减轻卡顿。重新打开游戏并联网即可下载，无需重装 APK。"
+  "notes": "问墟录 0.5.1 热更新：修复光门确认前往被摇杆挡住。补丁下载改走 jsDelivr，便于国内网络获取。"
 }
