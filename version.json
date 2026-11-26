@@ -1,0 +1,7 @@
+{
+  "contentVersion": "0.5.0",
+  "minApkVersionCode": 5,
+  "pckUrl": "",
+  "sha256": "",
+  "notes": "问墟录 0.5.0 首发内容。当前无需下载补丁，游戏会提示已是最新并进入。若最低 versionCode 高于安装包，则需要重新安装 APK（引擎 / 原生 / 权限变更无法热更新）。"
+}
